@@ -1,0 +1,27 @@
+Variable,Role,Type,Range / values,Description,Expected effect on attrition,Basis
+EmployeeID,Identifier,Text,E10001–,Unique employee code (not used for prediction),—,—
+Age,Independent,Integer,21–60,Age in years,Younger: higher,Griffeth et al. (2000)
+Gender,Independent (excluded from model),Category,Male / Female,Gender,No effect (by design),Fairness choice
+MaritalStatus,Independent,Category,Single / Married,Marital status,Single: higher,Assumption (mobility)
+Education,Independent,Category,4 levels,Highest qualification,Small,—
+Department,Independent,Category,7 departments,Business unit,"Data & AI, Sales higher",Assumption (skill demand)
+Location,Independent,Category,6 cities,Delivery centre,"Bengaluru, Hyderabad higher",Assumption (job market depth)
+JobLevel,Independent,Integer,1–5,L1 Associate to L5 Senior Manager,Through pay/age,—
+TotalExperience,Independent,Integer,0–35 yrs,Total work experience,Through age/level,—
+YearsAtCompany,Independent,Integer,0–35 yrs,Tenure with this firm,< 2 yrs higher; 8+ lower,People Matters (2025): early attrition
+NumPrevCompanies,Independent,Integer,0–9,Previous employers,More: higher,Job-hopping history
+YearsSinceLastPromotion,Independent,Integer,0–yrs,Years since last promotion,Longer: higher,Naukri survey: career growth
+PerformanceRating,Independent,Integer,1–5,Last appraisal rating,1 higher; 5 + underpaid higher,Assumption (poaching of stars)
+AnnualCTC_LPA,Independent,Float,₹ LPA,Annual cost to company,Through CompaRatio,Salary guides 2025–26
+CompaRatio,Independent,Float,≈0.6–1.6,"Pay ÷ market median for same level, dept, city",Below 1: higher,Indian IT majors study: compensation
+LastHikePct,Independent,Float,0–25 %,Last annual pay rise,Smaller: higher,Aon (2025): avg 8.9%
+AvgWeeklyHours,Independent,Integer,38–70,Average weekly hours,Longer: higher,SHRM India: burnout
+WorkMode,Independent,Category,Hybrid / Office / Remote,Work arrangement,Office-only higher,SHRM India: flexibility
+CommuteKm,Independent,Integer,0–45,One-way commute,Longer: higher,Assumption
+TrainingHoursLastYear,Independent,Integer,0–120,Learning hours last year,More: lower,Career development
+OnBench,Independent,Category,Yes / No,Not allocated to a billable project,Yes: higher,Assumption (IT services)
+JobSatisfaction,Independent,Integer,1–5,Survey: job satisfaction,Lower: higher,Griffeth et al. (2000)
+ManagerRelationship,Independent,Integer,1–5,Survey: relationship with manager,Lower: higher,Naukri survey: bad bosses
+WorkLifeBalance,Independent,Integer,1–5,Survey: work-life balance,Lower: higher,SHRM India
+CareerGrowthSatisfaction,Independent,Integer,1–5,Survey: career growth,Lower: higher,Naukri survey: career growth
+Attrition,Dependent,Category,Yes / No,Left voluntarily within 12 months,—,Calibrated to 15%

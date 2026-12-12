@@ -1,0 +1,401 @@
+EmployeeID,Age,Gender,MaritalStatus,Education,Department,Location,JobLevel,TotalExperience,YearsAtCompany,NumPrevCompanies,YearsSinceLastPromotion,PerformanceRating,AnnualCTC_LPA,CompaRatio,LastHikePct,AvgWeeklyHours,WorkMode,CommuteKm,TrainingHoursLastYear,OnBench,JobSatisfaction,ManagerRelationship,WorkLifeBalance,CareerGrowthSatisfaction
+N20001,26,Female,Single,B.E. / B.Tech,Application Development,Bengaluru,2,4,4,0,0,2,9.75,1.02,4.7,40,Hybrid,21,27.0,No,4.0,4.0,4.0,2.0
+N20002,31,Male,Married,B.E. / B.Tech,Data & AI,Bengaluru,3,8,3,1,0,3,17.91,0.91,14.3,46,Hybrid,9,12.0,No,3.0,2.0,,5.0
+N20003,37,Male,Married,B.E. / B.Tech,Testing & QA,Hyderabad,5,15,5,5,1,3,28.83,0.94,7.2,43,Remote,0,34.0,No,2.0,2.0,5.0,3.0
+N20004,25,Male,Single,B.E. / B.Tech,Testing & QA,Bengaluru,1,2,2,0,2,5,5.93,1.28,13.5,46,Office,5,13.0,No,4.0,3.0,3.0,4.0
+N20005,26,Male,Married,B.E. / B.Tech,Testing & QA,Bengaluru,2,4,2,1,2,3,6.85,0.82,13.0,48,Office,14,27.0,No,4.0,3.0,1.0,4.0
+N20006,35,Female,Married,MBA,Consulting & Business Analysis,Chennai,4,10,3,1,3,2,20.06,0.85,5.4,44,Hybrid,13,13.0,No,4.0,4.0,4.0,3.0
+N20007,26,Male,Single,M.Tech / MCA,Sales & Presales,Hyderabad,3,3,1,2,1,4,16.15,1.02,10.2,60,Office,9,19.0,No,3.0,4.0,1.0,5.0
+N20008,27,Male,Single,B.E. / B.Tech,Application Development,Chennai,2,4,1,1,1,3,9.71,1.13,7.1,45,Hybrid,19,21.0,Yes,3.0,3.0,2.0,3.0
+N20009,24,Female,Single,B.E. / B.Tech,Data & AI,Bengaluru,2,3,1,1,0,4,10.4,0.94,12.5,49,Hybrid,21,10.0,No,5.0,3.0,3.0,5.0
+N20010,34,Female,Married,M.Tech / MCA,Application Development,Chennai,4,11,11,0,2,4,18.77,0.85,9.6,49,Hybrid,7,14.0,No,4.0,4.0,5.0,1.0
+N20011,26,Male,Single,B.E. / B.Tech,Support Functions,Bengaluru,2,3,2,1,1,1,9.54,1.22,5.8,52,Office,13,10.0,No,1.0,4.0,,3.0
+N20012,28,Male,Married,B.E. / B.Tech,Support Functions,Delhi NCR,3,5,5,0,1,3,12.15,0.98,11.4,41,Hybrid,12,7.0,No,2.0,3.0,3.0,3.0
+N20013,32,Male,Married,B.E. / B.Tech,Data & AI,Delhi NCR,4,10,4,3,1,3,30.93,1.13,12.1,43,Hybrid,7,5.0,No,4.0,3.0,2.0,3.0
+N20014,31,Male,Married,M.Tech / MCA,Consulting & Business Analysis,Chennai,3,8,3,1,3,2,12.19,0.76,9.0,44,Remote,0,44.0,No,2.0,3.0,5.0,3.0
+N20015,31,Male,Single,BCA / B.Sc,Infrastructure & Cloud,Hyderabad,4,10,10,0,3,3,17.77,0.75,8.4,49,Remote,0,3.0,No,2.0,3.0,3.0,3.0
+N20016,37,Male,Married,MBA,Consulting & Business Analysis,Bengaluru,4,12,7,3,3,4,29.46,1.04,8.4,50,Hybrid,6,54.0,No,4.0,5.0,2.0,3.0
+N20017,30,Female,Married,BCA / B.Sc,Testing & QA,Chennai,2,7,7,0,0,5,10.36,1.23,12.1,42,Hybrid,14,12.0,No,3.0,4.0,5.0,3.0
+N20018,27,Male,Married,M.Tech / MCA,Application Development,Pune,3,4,1,3,0,5,16.64,1.19,18.6,48,Hybrid,26,54.0,No,5.0,3.0,1.0,
+N20019,28,Male,Married,BCA / B.Sc,Application Development,Bengaluru,3,6,6,0,0,4,18.66,1.23,11.5,39,Hybrid,11,3.0,No,4.0,1.0,5.0,4.0
+N20020,29,Male,Single,B.E. / B.Tech,Application Development,Pune,3,8,8,0,3,3,13.26,0.88,10.3,55,Hybrid,6,2.0,No,2.0,5.0,1.0,4.0
+N20021,26,Male,Married,B.E. / B.Tech,Infrastructure & Cloud,Bengaluru,1,3,1,2,1,1,6.85,1.2,1.1,53,Hybrid,7,,No,1.0,2.0,4.0,2.0
+N20022,32,Male,Married,BCA / B.Sc,Testing & QA,Hyderabad,3,9,5,1,2,3,12.14,0.85,11.3,50,Hybrid,18,43.0,No,2.0,3.0,2.0,3.0
+N20023,26,Female,Single,B.E. / B.Tech,Data & AI,Pune,2,5,3,1,1,3,9.97,0.91,9.5,45,Office,4,8.0,No,4.0,3.0,2.0,3.0
+N20024,28,Female,Single,B.E. / B.Tech,Application Development,Delhi NCR,2,5,3,2,0,4,9.71,1.02,10.0,44,Hybrid,6,36.0,Yes,3.0,4.0,4.0,4.0
+N20025,26,Female,Single,M.Tech / MCA,Testing & QA,Hyderabad,3,3,1,2,1,3,15.72,1.24,11.0,49,Hybrid,13,30.0,No,3.0,4.0,3.0,5.0
+N20026,33,Male,Married,B.E. / B.Tech,Testing & QA,Bengaluru,5,12,12,0,5,2,26.12,0.81,7.4,42,Office,13,26.0,No,3.0,2.0,4.0,3.0
+N20027,31,Female,Married,M.Tech / MCA,Application Development,Hyderabad,4,6,4,2,1,3,22.59,1.0,4.6,40,Hybrid,9,13.0,No,2.0,5.0,3.0,4.0
+N20028,26,Female,Single,MBA,Infrastructure & Cloud,Bengaluru,1,1,1,0,1,2,6.16,1.16,7.8,49,Office,18,33.0,No,4.0,2.0,2.0,3.0
+N20029,24,Male,Single,B.E. / B.Tech,Testing & QA,Kochi,1,1,1,0,1,2,2.99,0.81,7.0,47,Hybrid,13,14.0,No,4.0,5.0,4.0,4.0
+N20030,26,Male,Married,BCA / B.Sc,Application Development,Delhi NCR,2,5,5,0,5,3,10.86,1.14,6.6,54,Office,21,12.0,No,4.0,4.0,1.0,1.0
+N20031,27,Male,Single,B.E. / B.Tech,Application Development,Pune,1,5,0,4,0,5,6.58,1.22,13.2,43,Hybrid,23,6.0,No,3.0,5.0,3.0,3.0
+N20032,26,Male,Single,M.Tech / MCA,Sales & Presales,Bengaluru,1,2,2,0,1,1,5.74,0.99,2.6,53,Office,21,24.0,No,2.0,4.0,1.0,2.0
+N20033,27,Female,Single,B.E. / B.Tech,Consulting & Business Analysis,Bengaluru,2,5,2,2,0,5,14.99,1.37,16.6,44,Remote,0,74.0,No,5.0,4.0,4.0,5.0
+N20034,29,Male,Single,M.Tech / MCA,Infrastructure & Cloud,Kochi,1,4,1,2,1,4,4.37,0.89,12.9,47,Hybrid,7,26.0,No,4.0,5.0,3.0,5.0
+N20035,24,Male,Single,B.E. / B.Tech,Testing & QA,Bengaluru,2,2,0,4,0,5,8.52,1.05,13.9,48,Hybrid,16,27.0,No,4.0,3.0,3.0,4.0
+N20036,21,Female,Single,B.E. / B.Tech,Support Functions,Bengaluru,1,0,0,0,0,4,4.76,1.15,11.6,44,Remote,0,20.0,No,4.0,5.0,4.0,5.0
+N20037,25,Male,Single,B.E. / B.Tech,Infrastructure & Cloud,Delhi NCR,2,3,1,1,1,3,10.04,1.08,9.9,43,Remote,0,9.0,No,3.0,3.0,2.0,4.0
+N20038,30,Male,Married,M.Tech / MCA,Testing & QA,Hyderabad,3,6,4,2,1,4,10.54,0.83,12.9,50,Office,22,31.0,No,3.0,4.0,2.0,3.0
+N20039,31,Male,Married,MBA,Sales & Presales,Hyderabad,3,6,4,1,3,5,14.45,0.91,16.5,42,Hybrid,5,28.0,No,4.0,5.0,3.0,2.0
+N20040,37,Male,Married,M.Tech / MCA,Application Development,Hyderabad,4,13,13,0,8,4,17.51,0.69,14.9,54,Hybrid,8,6.0,No,3.0,4.0,3.0,1.0
+N20041,35,Male,Married,B.E. / B.Tech,Data & AI,Chennai,4,12,12,0,1,1,27.91,1.01,2.3,38,Office,10,9.0,No,,5.0,3.0,1.0
+N20042,30,Male,Single,BCA / B.Sc,Application Development,Pune,3,7,1,2,1,3,17.82,1.22,7.9,52,Office,7,25.0,No,1.0,4.0,2.0,4.0
+N20043,33,Male,Married,BCA / B.Sc,Application Development,Delhi NCR,5,11,11,0,1,5,26.42,0.75,13.9,43,Hybrid,8,19.0,No,4.0,1.0,2.0,5.0
+N20044,38,Male,Married,B.E. / B.Tech,Data & AI,Pune,5,17,17,0,3,3,39.33,0.89,8.1,44,Hybrid,8,24.0,No,3.0,1.0,4.0,2.0
+N20045,26,Male,Single,B.E. / B.Tech,Application Development,Hyderabad,2,3,3,0,1,2,6.25,0.71,8.3,38,Hybrid,13,30.0,No,1.0,2.0,3.0,3.0
+N20046,25,Female,Single,B.E. / B.Tech,Infrastructure & Cloud,Bengaluru,2,3,2,2,2,3,7.93,0.82,7.7,46,Hybrid,34,31.0,No,3.0,1.0,4.0,2.0
+N20047,38,Female,Married,MBA,Infrastructure & Cloud,Chennai,4,13,11,2,5,1,22.44,0.89,3.8,48,Hybrid,2,17.0,No,2.0,1.0,4.0,3.0
+N20048,33,Male,Married,BCA / B.Sc,Application Development,Bengaluru,4,10,10,0,0,3,19.66,0.83,8.4,51,Hybrid,6,7.0,No,4.0,3.0,1.0,2.0
+N20049,34,Male,Married,B.E. / B.Tech,Data & AI,Pune,4,12,12,0,12,3,22.29,0.78,10.7,51,Hybrid,8,10.0,No,3.0,3.0,3.0,1.0
+N20050,27,Female,Married,B.E. / B.Tech,Infrastructure & Cloud,Pune,3,6,6,0,4,3,13.69,0.93,11.7,46,Hybrid,10,5.0,No,3.0,3.0,5.0,4.0
+N20051,32,Male,Single,BCA / B.Sc,Data & AI,Kochi,4,10,1,4,1,3,19.86,0.84,7.6,46,Hybrid,4,5.0,No,3.0,4.0,3.0,3.0
+N20052,38,Male,Married,BCA / B.Sc,Testing & QA,Bengaluru,5,16,16,0,4,3,23.32,0.69,7.7,48,Hybrid,1,40.0,No,4.0,3.0,4.0,1.0
+N20053,24,Female,Single,B.E. / B.Tech,Testing & QA,Bengaluru,1,2,2,0,1,4,5.02,1.09,13.8,48,Office,13,33.0,No,4.0,3.0,2.0,4.0
+N20054,32,Male,Married,MBA,Infrastructure & Cloud,Chennai,2,9,7,2,0,2,8.16,0.76,8.4,54,Office,8,19.0,No,1.0,2.0,3.0,3.0
+N20055,45,Female,Married,B.E. / B.Tech,Testing & QA,Hyderabad,5,23,8,8,1,3,54.43,1.34,10.4,47,Office,5,23.0,No,,3.0,1.0,4.0
+N20056,34,Male,Married,B.E. / B.Tech,Data & AI,Bengaluru,4,12,12,0,0,2,23.56,0.77,10.2,42,Hybrid,4,16.0,No,3.0,3.0,5.0,3.0
+N20057,29,Male,Single,M.Tech / MCA,Infrastructure & Cloud,Delhi NCR,2,6,6,0,2,5,9.05,0.87,15.3,50,Hybrid,8,10.0,No,2.0,4.0,1.0,3.0
+N20058,25,Female,Single,B.E. / B.Tech,Testing & QA,Chennai,3,3,0,2,0,2,12.21,1.02,6.8,38,Hybrid,4,84.0,No,5.0,2.0,3.0,5.0
+N20059,37,Male,Married,B.E. / B.Tech,Application Development,Bengaluru,5,15,15,0,0,5,33.61,0.92,12.5,41,Hybrid,10,42.0,No,5.0,2.0,4.0,4.0
+N20060,33,Male,Married,MBA,Consulting & Business Analysis,Bengaluru,3,8,5,3,2,1,15.34,0.85,3.8,46,Office,10,42.0,No,2.0,3.0,4.0,3.0
+N20061,27,Female,Married,B.E. / B.Tech,Infrastructure & Cloud,Delhi NCR,1,4,2,3,1,3,4.42,0.78,10.8,47,Office,7,30.0,No,4.0,3.0,2.0,3.0
+N20062,35,Female,Married,M.Tech / MCA,Application Development,Pune,4,11,4,2,0,3,20.64,0.9,10.8,53,Hybrid,12,15.0,No,3.0,2.0,3.0,4.0
+N20063,26,Female,Single,BCA / B.Sc,Infrastructure & Cloud,Kochi,1,3,3,0,1,2,5.27,1.11,4.9,48,Hybrid,15,33.0,No,4.0,2.0,3.0,4.0
+N20064,34,Male,Married,B.E. / B.Tech,Application Development,Pune,3,11,3,4,1,2,16.07,0.96,4.2,46,Hybrid,4,24.0,No,3.0,1.0,5.0,3.0
+N20065,25,Male,Married,M.Tech / MCA,Sales & Presales,Bengaluru,1,2,2,0,2,4,5.64,0.98,7.2,52,Hybrid,7,23.0,No,5.0,2.0,1.0,3.0
+N20066,29,Female,Married,B.E. / B.Tech,Support Functions,Bengaluru,4,6,2,5,1,3,21.34,1.06,8.5,46,Hybrid,19,44.0,No,3.0,4.0,5.0,4.0
+N20067,29,Male,Single,BCA / B.Sc,Application Development,Hyderabad,3,8,3,2,2,2,15.89,1.02,8.2,50,Hybrid,16,10.0,No,3.0,3.0,3.0,3.0
+N20068,22,Female,Single,BCA / B.Sc,Testing & QA,Chennai,1,1,0,3,0,3,3.89,0.97,10.4,51,Hybrid,4,20.0,No,5.0,4.0,4.0,3.0
+N20069,29,Female,Single,B.E. / B.Tech,Data & AI,Bengaluru,3,8,1,5,1,1,24.11,1.23,4.0,50,Hybrid,25,47.0,Yes,2.0,4.0,3.0,3.0
+N20070,23,Female,Single,B.E. / B.Tech,Application Development,Hyderabad,1,1,0,1,0,3,4.4,0.91,7.2,47,Hybrid,27,10.0,No,2.0,1.0,2.0,5.0
+N20071,28,Male,Single,B.E. / B.Tech,Infrastructure & Cloud,Hyderabad,4,7,2,5,1,2,25.55,1.07,10.3,44,Hybrid,31,38.0,No,,2.0,3.0,4.0
+N20072,35,Female,Married,BCA / B.Sc,Testing & QA,Chennai,4,12,4,5,1,3,17.92,0.88,9.1,40,Hybrid,14,27.0,Yes,3.0,3.0,3.0,2.0
+N20073,27,Female,Married,MBA,Consulting & Business Analysis,Bengaluru,2,3,3,0,0,4,9.64,0.95,11.4,51,Hybrid,2,11.0,No,2.0,4.0,4.0,5.0
+N20074,29,Male,Married,BCA / B.Sc,Support Functions,Delhi NCR,3,7,6,1,4,3,16.15,1.25,11.8,44,Hybrid,36,19.0,No,5.0,3.0,4.0,1.0
+N20075,28,Male,Married,M.Tech / MCA,Sales & Presales,Hyderabad,2,5,2,2,2,3,12.1,1.16,11.7,52,Office,6,10.0,No,2.0,,,4.0
+N20076,33,Female,Married,M.Tech / MCA,Data & AI,Delhi NCR,4,10,3,4,3,3,29.03,1.06,9.6,45,Hybrid,10,22.0,No,4.0,3.0,4.0,1.0
+N20077,33,Male,Single,M.Tech / MCA,Application Development,Delhi NCR,2,9,9,0,1,3,9.52,0.87,6.6,49,Hybrid,15,3.0,No,4.0,2.0,4.0,3.0
+N20078,33,Male,Married,B.E. / B.Tech,Support Functions,Delhi NCR,4,12,9,1,1,3,25.22,1.2,10.5,44,Office,23,8.0,No,4.0,5.0,3.0,5.0
+N20079,30,Male,Single,BCA / B.Sc,Application Development,Bengaluru,3,8,4,4,4,5,18.19,1.11,15.9,40,Remote,0,26.0,No,5.0,5.0,5.0,
+N20080,26,Female,Single,B.E. / B.Tech,Application Development,Delhi NCR,2,3,2,1,2,4,9.09,1.03,11.1,45,Hybrid,11,10.0,No,5.0,5.0,4.0,4.0
+N20081,26,Female,Single,B.E. / B.Tech,Application Development,Bengaluru,2,3,2,1,2,4,8.16,0.89,14.9,38,Hybrid,9,5.0,No,2.0,5.0,4.0,3.0
+N20082,23,Female,Single,MBA,Data & AI,Hyderabad,1,0,0,0,0,3,4.75,0.85,8.2,46,Hybrid,22,17.0,No,2.0,3.0,4.0,4.0
+N20083,26,Male,Married,B.E. / B.Tech,Infrastructure & Cloud,Bengaluru,2,4,3,1,1,3,10.63,1.06,10.2,62,Hybrid,22,12.0,No,3.0,4.0,1.0,3.0
+N20084,29,Male,Single,M.Tech / MCA,Application Development,Pune,2,5,5,0,3,4,8.31,0.91,10.2,53,Hybrid,12,37.0,No,4.0,3.0,2.0,4.0
+N20085,27,Female,Married,B.E. / B.Tech,Application Development,Bengaluru,4,6,2,1,2,3,25.76,1.08,8.1,54,Remote,0,10.0,No,3.0,3.0,5.0,4.0
+N20086,28,Male,Married,B.E. / B.Tech,Infrastructure & Cloud,Kochi,2,5,2,3,1,5,7.96,0.92,15.4,46,Office,4,30.0,Yes,3.0,5.0,3.0,4.0
+N20087,27,Female,Single,M.Tech / MCA,Infrastructure & Cloud,Bengaluru,2,3,0,1,0,3,9.28,0.96,12.3,43,Hybrid,6,63.0,No,3.0,1.0,4.0,4.0
+N20088,29,Male,Married,B.E. / B.Tech,Infrastructure & Cloud,Pune,3,6,2,5,0,5,15.47,1.05,10.6,45,Hybrid,12,22.0,Yes,4.0,4.0,3.0,2.0
+N20089,27,Male,Single,BCA / B.Sc,Infrastructure & Cloud,Delhi NCR,2,5,5,0,3,3,10.54,1.05,12.5,51,Hybrid,7,36.0,No,4.0,4.0,2.0,4.0
+N20090,21,Female,Single,BCA / B.Sc,Sales & Presales,Bengaluru,1,0,0,0,0,4,4.86,0.91,12.6,43,Office,34,18.0,No,5.0,5.0,2.0,4.0
+N20091,24,Male,Single,BCA / B.Sc,Support Functions,Pune,2,3,3,0,0,4,6.96,0.96,7.8,55,Hybrid,11,14.0,No,2.0,4.0,5.0,2.0
+N20092,26,Male,Single,B.E. / B.Tech,Application Development,Pune,2,3,3,0,3,3,8.37,0.98,7.6,44,Office,20,1.0,No,3.0,2.0,3.0,2.0
+N20093,26,Male,Single,B.E. / B.Tech,Support Functions,Chennai,2,5,1,1,1,3,7.22,0.95,11.2,42,Hybrid,8,11.0,No,4.0,4.0,4.0,3.0
+N20094,33,Female,Married,MBA,Consulting & Business Analysis,Chennai,3,9,3,2,2,1,17.2,1.03,0.5,53,Hybrid,12,24.0,No,3.0,3.0,2.0,1.0
+N20095,31,Male,Married,B.E. / B.Tech,Data & AI,Delhi NCR,3,9,5,2,2,3,25.87,1.32,7.5,48,Office,1,17.0,No,2.0,5.0,2.0,1.0
+N20096,25,Male,Single,B.E. / B.Tech,Data & AI,Delhi NCR,2,2,1,1,1,3,15.43,1.45,11.2,50,Hybrid,12,,No,2.0,4.0,2.0,4.0
+N20097,43,Male,Married,M.Tech / MCA,Infrastructure & Cloud,Pune,5,19,19,0,2,5,24.42,0.59,18.1,38,Hybrid,6,21.0,No,5.0,4.0,,5.0
+N20098,33,Female,Married,B.E. / B.Tech,Support Functions,Hyderabad,5,12,6,1,4,3,29.46,0.99,5.9,41,Hybrid,5,53.0,No,4.0,3.0,2.0,4.0
+N20099,36,Female,Married,B.E. / B.Tech,Application Development,Bengaluru,5,15,15,0,4,2,30.05,0.82,7.4,47,Remote,0,25.0,No,2.0,4.0,3.0,1.0
+N20100,23,Male,Single,B.E. / B.Tech,Infrastructure & Cloud,Bengaluru,1,0,0,0,0,3,6.18,1.21,11.5,47,Office,21,15.0,No,4.0,,4.0,5.0
+N20101,31,Male,Married,BCA / B.Sc,Consulting & Business Analysis,Delhi NCR,4,8,1,3,1,2,26.3,1.04,6.0,56,Hybrid,33,21.0,No,2.0,3.0,1.0,3.0
+N20102,33,Male,Married,M.Tech / MCA,Application Development,Bengaluru,3,8,4,2,0,4,14.74,0.9,11.0,44,Hybrid,4,22.0,No,5.0,5.0,5.0,4.0
+N20103,28,Female,Married,M.Tech / MCA,Infrastructure & Cloud,Delhi NCR,2,4,3,1,2,3,11.76,1.22,7.9,48,Hybrid,19,38.0,No,3.0,2.0,3.0,4.0
+N20104,34,Female,Married,B.E. / B.Tech,Testing & QA,Hyderabad,4,13,7,5,2,4,23.74,1.06,12.3,55,Office,4,39.0,Yes,3.0,2.0,1.0,3.0
+N20105,26,Male,Single,B.E. / B.Tech,Consulting & Business Analysis,Bengaluru,2,5,1,2,1,3,8.9,0.82,9.1,38,Office,9,5.0,No,4.0,2.0,5.0,3.0
+N20106,29,Male,Single,B.E. / B.Tech,Application Development,Hyderabad,3,7,3,3,1,3,12.79,0.85,8.1,40,Hybrid,9,13.0,No,4.0,3.0,2.0,3.0
+N20107,28,Male,Married,B.E. / B.Tech,Infrastructure & Cloud,Hyderabad,1,5,5,0,2,5,6.24,1.07,12.2,45,Office,22,2.0,No,5.0,3.0,3.0,3.0
+N20108,27,Male,Single,MBA,Sales & Presales,Bengaluru,3,4,4,0,1,3,15.78,0.95,11.2,43,Office,20,25.0,No,2.0,4.0,4.0,3.0
+N20109,23,Male,Single,B.E. / B.Tech,Data & AI,Hyderabad,1,1,0,2,0,2,5.13,0.89,4.4,40,Hybrid,7,29.0,No,2.0,4.0,4.0,3.0
+N20110,25,Male,Single,B.E. / B.Tech,Application Development,Delhi NCR,2,4,3,1,1,2,9.54,1.04,6.4,48,Hybrid,13,,No,3.0,3.0,3.0,3.0
+N20111,24,Female,Single,M.Tech / MCA,Data & AI,Hyderabad,1,1,0,1,0,4,7.8,1.35,10.8,53,Remote,0,15.0,No,3.0,3.0,4.0,5.0
+N20112,23,Male,Single,B.E. / B.Tech,Application Development,Pune,1,2,1,1,1,2,5.08,1.05,8.0,41,Office,3,2.0,No,2.0,2.0,3.0,1.0
+N20113,34,Male,Married,B.E. / B.Tech,Data & AI,Kochi,4,11,8,1,5,1,23.45,0.95,6.2,52,Hybrid,15,35.0,No,2.0,3.0,4.0,1.0
+N20114,30,Female,Married,M.Tech / MCA,Application Development,Bengaluru,3,7,1,3,1,2,21.1,1.34,6.7,42,Office,6,12.0,Yes,3.0,2.0,3.0,4.0
+N20115,29,Female,Married,BCA / B.Sc,Application Development,Pune,3,8,8,0,1,4,13.74,0.91,12.5,44,Hybrid,16,41.0,No,5.0,4.0,3.0,4.0
+N20116,30,Female,Single,BCA / B.Sc,Application Development,Kochi,3,7,2,2,0,3,16.74,1.28,7.9,52,Hybrid,22,30.0,No,4.0,3.0,,3.0
+N20117,30,Female,Married,B.E. / B.Tech,Application Development,Pune,3,7,3,1,1,2,14.78,1.02,10.1,50,Hybrid,8,13.0,No,3.0,2.0,2.0,4.0
+N20118,29,Female,Single,B.E. / B.Tech,Infrastructure & Cloud,Pune,3,7,0,3,0,2,15.73,1.03,5.2,47,Hybrid,6,94.0,No,5.0,,2.0,3.0
+N20119,25,Male,Married,B.E. / B.Tech,Application Development,Pune,1,2,2,0,1,4,4.23,0.87,16.2,47,Remote,0,34.0,No,4.0,5.0,,4.0
+N20120,27,Male,Married,B.E. / B.Tech,Infrastructure & Cloud,Bengaluru,2,5,5,0,1,3,7.84,0.75,6.1,47,Hybrid,12,7.0,No,5.0,5.0,3.0,4.0
+N20121,35,Male,Married,B.E. / B.Tech,Data & AI,Chennai,3,13,4,3,4,3,20.82,1.0,8.2,40,Hybrid,7,6.0,Yes,1.0,4.0,2.0,1.0
+N20122,27,Male,Single,MBA,Sales & Presales,Delhi NCR,2,3,3,0,1,3,9.84,1.01,9.4,54,Hybrid,16,14.0,No,2.0,3.0,3.0,4.0
+N20123,27,Male,Single,B.E. / B.Tech,Testing & QA,Kochi,2,4,1,1,1,2,6.19,0.88,6.1,49,Hybrid,4,,No,3.0,4.0,5.0,4.0
+N20124,24,Male,Single,B.E. / B.Tech,Application Development,Pune,1,1,0,1,0,3,4.51,0.96,3.9,38,Hybrid,7,9.0,No,1.0,4.0,4.0,2.0
+N20125,21,Male,Single,B.E. / B.Tech,Application Development,Hyderabad,1,0,0,0,0,5,4.49,0.97,16.4,52,Hybrid,16,20.0,No,5.0,4.0,4.0,5.0
+N20126,29,Male,Single,B.E. / B.Tech,Application Development,Chennai,3,7,4,1,3,2,10.93,0.77,5.6,40,Remote,0,11.0,No,4.0,2.0,3.0,3.0
+N20127,24,Male,Single,B.E. / B.Tech,Data & AI,Kochi,1,2,0,1,0,3,5.02,0.96,11.6,49,Hybrid,9,15.0,No,3.0,3.0,3.0,4.0
+N20128,35,Female,Married,MBA,Consulting & Business Analysis,Kochi,4,11,5,4,3,3,16.62,0.73,8.0,40,Remote,0,26.0,No,4.0,4.0,4.0,3.0
+N20129,35,Male,Married,B.E. / B.Tech,Testing & QA,Hyderabad,4,14,8,2,4,3,20.46,0.88,10.0,56,Hybrid,3,8.0,No,3.0,2.0,3.0,2.0
+N20130,28,Female,Single,B.E. / B.Tech,Infrastructure & Cloud,Kochi,3,7,3,2,1,3,13.8,1.0,11.1,53,Hybrid,12,10.0,No,5.0,4.0,5.0,3.0
+N20131,23,Male,Single,B.E. / B.Tech,Support Functions,Chennai,1,2,1,1,1,3,4.89,1.22,7.3,48,Hybrid,10,20.0,No,5.0,1.0,3.0,4.0
+N20132,34,Male,Married,B.E. / B.Tech,Data & AI,Delhi NCR,4,13,5,3,2,4,22.76,0.74,13.5,49,Remote,0,22.0,Yes,3.0,2.0,3.0,5.0
+N20133,35,Male,Married,MBA,Consulting & Business Analysis,Bengaluru,5,10,10,0,2,4,30.94,0.77,12.0,41,Remote,0,46.0,No,4.0,4.0,5.0,4.0
+N20134,26,Male,Single,MBA,Sales & Presales,Kochi,3,3,3,0,0,3,14.85,1.07,8.6,43,Hybrid,24,31.0,No,4.0,2.0,5.0,5.0
+N20135,33,Male,Single,B.E. / B.Tech,Application Development,Chennai,4,10,3,2,0,5,23.26,1.09,17.8,54,Remote,0,16.0,No,4.0,3.0,3.0,5.0
+N20136,24,Male,Single,B.E. / B.Tech,Data & AI,Bengaluru,1,2,1,2,1,1,6.16,0.98,7.7,49,Hybrid,8,27.0,No,3.0,1.0,4.0,4.0
+N20137,28,Female,Married,B.E. / B.Tech,Data & AI,Pune,2,5,5,0,2,2,13.73,1.25,10.9,48,Hybrid,6,12.0,No,3.0,3.0,4.0,4.0
+N20138,26,Female,Single,BCA / B.Sc,Sales & Presales,Bengaluru,2,4,2,2,1,2,9.85,0.94,6.8,44,Hybrid,9,13.0,No,4.0,4.0,4.0,5.0
+N20139,34,Female,Married,B.E. / B.Tech,Testing & QA,Chennai,5,11,1,5,0,3,34.05,1.17,6.1,43,Hybrid,12,9.0,No,4.0,5.0,2.0,2.0
+N20140,25,Female,Single,B.E. / B.Tech,Data & AI,Pune,2,3,3,0,3,4,11.27,1.1,8.2,44,Hybrid,9,14.0,No,4.0,1.0,5.0,3.0
+N20141,34,Female,Married,B.E. / B.Tech,Infrastructure & Cloud,Pune,4,11,7,3,1,5,17.78,0.74,14.6,50,Hybrid,13,41.0,No,4.0,3.0,5.0,5.0
+N20142,29,Female,Married,M.Tech / MCA,Testing & QA,Delhi NCR,2,4,4,0,4,3,8.31,1.03,7.8,52,Hybrid,16,3.0,No,3.0,5.0,,3.0
+N20143,28,Male,Single,B.E. / B.Tech,Application Development,Chennai,4,6,4,1,0,5,22.44,1.05,14.8,57,Hybrid,3,17.0,No,4.0,4.0,2.0,5.0
+N20144,24,Male,Single,M.Tech / MCA,Testing & QA,Bengaluru,1,1,1,0,1,4,3.65,0.82,10.7,46,Office,12,35.0,No,5.0,4.0,3.0,4.0
+N20145,29,Female,Single,B.E. / B.Tech,Support Functions,Chennai,3,7,7,0,1,1,14.2,1.18,0.9,45,Hybrid,16,22.0,No,3.0,3.0,3.0,3.0
+N20146,30,Male,Single,B.E. / B.Tech,Application Development,Pune,3,8,3,5,3,2,14.73,0.97,6.7,43,Office,6,8.0,No,4.0,2.0,4.0,3.0
+N20147,37,Female,Married,M.Tech / MCA,Application Development,Bengaluru,4,14,6,6,4,2,34.65,1.26,9.2,38,Hybrid,11,20.0,No,3.0,3.0,5.0,4.0
+N20148,31,Male,Married,BCA / B.Sc,Testing & QA,Hyderabad,2,8,1,6,1,4,7.67,0.83,10.9,49,Hybrid,6,39.0,No,3.0,3.0,3.0,4.0
+N20149,27,Female,Single,B.E. / B.Tech,Application Development,Pune,3,6,1,3,1,3,12.93,0.92,7.8,39,Hybrid,8,25.0,No,5.0,5.0,5.0,3.0
+N20150,29,Male,Married,MBA,Application Development,Delhi NCR,2,5,3,3,1,3,10.49,1.1,6.4,45,Remote,0,7.0,No,1.0,3.0,3.0,4.0
+N20151,31,Male,Married,MBA,Support Functions,Delhi NCR,3,7,3,3,1,3,12.18,0.95,9.4,43,Hybrid,23,5.0,No,4.0,4.0,4.0,4.0
+N20152,30,Male,Married,M.Tech / MCA,Application Development,Bengaluru,2,5,2,2,2,3,12.1,1.22,9.9,50,Remote,0,22.0,No,3.0,3.0,4.0,4.0
+N20153,26,Male,Single,B.E. / B.Tech,Infrastructure & Cloud,Hyderabad,2,4,2,1,2,3,9.06,0.95,8.8,47,Office,22,34.0,No,3.0,3.0,3.0,3.0
+N20154,27,Male,Single,B.E. / B.Tech,Application Development,Delhi NCR,2,5,2,2,0,2,7.07,0.74,7.4,52,Hybrid,27,24.0,Yes,1.0,2.0,3.0,5.0
+N20155,33,Male,Single,M.Tech / MCA,Data & AI,Pune,3,9,3,4,3,3,22.44,1.19,11.5,51,Hybrid,2,42.0,Yes,1.0,3.0,4.0,4.0
+N20156,28,Male,Married,BCA / B.Sc,Application Development,Delhi NCR,3,7,7,0,5,4,13.38,0.88,12.7,44,Hybrid,1,31.0,No,2.0,4.0,3.0,1.0
+N20157,29,Female,Single,MBA,Consulting & Business Analysis,Pune,2,4,2,3,2,5,9.91,1.02,8.6,42,Hybrid,25,54.0,No,4.0,4.0,3.0,2.0
+N20158,32,Female,Married,B.E. / B.Tech,Testing & QA,Bengaluru,3,9,9,0,2,2,12.82,0.86,9.0,48,Hybrid,3,26.0,No,4.0,4.0,2.0,2.0
+N20159,29,Male,Single,M.Tech / MCA,Application Development,Pune,3,4,4,0,4,3,14.94,1.07,9.4,48,Hybrid,19,31.0,No,3.0,3.0,5.0,2.0
+N20160,25,Male,Single,BCA / B.Sc,Consulting & Business Analysis,Pune,2,3,2,2,2,3,10.58,1.13,6.2,48,Hybrid,3,8.0,No,4.0,4.0,2.0,1.0
+N20161,32,Female,Married,B.E. / B.Tech,Infrastructure & Cloud,Delhi NCR,4,10,10,0,6,4,13.79,0.57,12.6,50,Office,17,7.0,No,,4.0,3.0,2.0
+N20162,24,Male,Single,B.E. / B.Tech,Testing & QA,Hyderabad,2,3,2,1,2,3,8.31,1.08,7.4,38,Hybrid,20,29.0,No,4.0,2.0,3.0,3.0
+N20163,23,Female,Married,BCA / B.Sc,Application Development,Bengaluru,1,1,0,1,0,3,4.02,0.8,6.8,45,Office,16,8.0,No,3.0,5.0,4.0,3.0
+N20164,27,Female,Single,MBA,Consulting & Business Analysis,Chennai,2,3,1,2,1,3,9.51,1.05,9.7,55,Hybrid,16,120.0,No,4.0,4.0,2.0,5.0
+N20165,24,Female,Single,BCA / B.Sc,Testing & QA,Hyderabad,2,3,1,3,1,2,7.69,1.0,8.4,44,Hybrid,5,32.0,No,2.0,2.0,5.0,5.0
+N20166,27,Male,Single,B.E. / B.Tech,Application Development,Pune,2,6,1,5,1,5,10.69,1.12,16.8,49,Office,25,47.0,No,5.0,4.0,3.0,4.0
+N20167,32,Female,Single,BCA / B.Sc,Support Functions,Kochi,3,9,5,2,2,3,8.81,0.73,8.7,39,Office,8,23.0,No,4.0,2.0,4.0,2.0
+N20168,27,Male,Single,MBA,Application Development,Chennai,3,3,3,0,2,3,12.62,0.93,9.6,52,Hybrid,5,8.0,No,1.0,3.0,3.0,3.0
+N20169,29,Female,Married,B.E. / B.Tech,Application Development,Chennai,3,6,1,2,1,3,18.59,1.37,8.2,48,Office,12,49.0,No,3.0,3.0,2.0,2.0
+N20170,28,Male,Single,B.E. / B.Tech,Testing & QA,Kochi,4,6,2,2,1,2,24.61,1.41,4.5,41,Hybrid,13,29.0,No,2.0,4.0,3.0,1.0
+N20171,38,Male,Married,B.E. / B.Tech,Application Development,Chennai,5,16,6,9,2,3,26.74,0.78,3.8,55,Office,12,20.0,No,3.0,1.0,,2.0
+N20172,26,Male,Single,B.E. / B.Tech,Application Development,Kochi,2,5,1,2,1,3,7.72,0.93,10.9,38,Hybrid,1,14.0,No,5.0,2.0,3.0,5.0
+N20173,24,Male,Single,BCA / B.Sc,Infrastructure & Cloud,Chennai,3,3,3,0,2,4,11.18,0.78,12.1,42,Hybrid,7,12.0,No,5.0,2.0,4.0,5.0
+N20174,24,Female,Single,B.E. / B.Tech,Support Functions,Pune,1,1,1,0,1,3,3.74,0.94,10.1,47,Hybrid,17,11.0,No,4.0,2.0,3.0,4.0
+N20175,23,Male,Single,B.E. / B.Tech,Support Functions,Hyderabad,1,0,0,0,0,3,4.62,1.17,8.9,38,Remote,0,13.0,No,3.0,3.0,5.0,4.0
+N20176,23,Female,Single,BCA / B.Sc,Application Development,Bengaluru,1,2,0,1,0,4,6.3,1.2,12.8,41,Hybrid,13,5.0,No,5.0,4.0,3.0,3.0
+N20177,31,Male,Single,B.E. / B.Tech,Sales & Presales,Pune,3,9,9,0,0,4,13.68,0.79,10.2,41,Hybrid,15,31.0,No,5.0,4.0,4.0,4.0
+N20178,33,Female,Married,B.E. / B.Tech,Application Development,Bengaluru,5,11,11,0,3,4,28.48,0.78,14.1,44,Hybrid,26,23.0,No,5.0,3.0,2.0,4.0
+N20179,33,Male,Married,B.E. / B.Tech,Consulting & Business Analysis,Bengaluru,4,10,5,4,0,2,20.1,0.77,8.9,47,Hybrid,16,48.0,Yes,,3.0,3.0,5.0
+N20180,28,Male,Single,B.E. / B.Tech,Application Development,Chennai,2,5,3,2,1,3,7.95,0.89,12.1,40,Hybrid,3,36.0,No,4.0,3.0,4.0,5.0
+N20181,31,Male,Single,B.E. / B.Tech,Data & AI,Chennai,3,9,4,1,1,2,19.83,1.09,4.6,48,Hybrid,8,25.0,No,4.0,1.0,2.0,3.0
+N20182,25,Female,Single,BCA / B.Sc,Data & AI,Bengaluru,2,3,1,1,1,3,11.63,1.06,10.3,48,Office,10,29.0,No,2.0,4.0,2.0,3.0
+N20183,24,Male,Single,B.E. / B.Tech,Sales & Presales,Bengaluru,1,2,2,0,2,2,6.49,1.12,5.6,51,Hybrid,5,35.0,No,3.0,1.0,4.0,2.0
+N20184,28,Male,Single,B.E. / B.Tech,Support Functions,Pune,2,5,3,1,2,3,8.85,1.13,8.2,38,Hybrid,1,31.0,No,3.0,5.0,3.0,2.0
+N20185,27,Female,Single,M.Tech / MCA,Application Development,Hyderabad,2,4,4,0,2,3,10.06,1.1,9.3,49,Office,10,44.0,No,3.0,,2.0,4.0
+N20186,33,Male,Married,B.E. / B.Tech,Data & AI,Pune,4,10,8,2,2,3,28.07,1.06,8.6,41,Hybrid,16,12.0,No,3.0,4.0,1.0,3.0
+N20187,30,Female,Married,B.E. / B.Tech,Data & AI,Bengaluru,3,8,3,1,2,2,17.13,0.87,3.3,45,Office,1,22.0,No,2.0,2.0,5.0,2.0
+N20188,25,Female,Married,BCA / B.Sc,Application Development,Delhi NCR,2,3,1,1,1,3,9.99,1.13,10.2,48,Hybrid,36,23.0,No,3.0,3.0,4.0,4.0
+N20189,25,Female,Single,B.E. / B.Tech,Data & AI,Bengaluru,2,3,0,2,0,4,9.61,0.87,12.8,55,Hybrid,12,13.0,No,3.0,3.0,3.0,2.0
+N20190,28,Male,Single,B.E. / B.Tech,Application Development,Hyderabad,3,6,2,2,0,2,10.46,0.73,6.7,53,Hybrid,8,16.0,No,3.0,2.0,3.0,3.0
+N20191,28,Female,Single,B.E. / B.Tech,Application Development,Hyderabad,3,6,6,0,2,3,10.2,0.71,9.2,51,Office,11,16.0,No,3.0,4.0,3.0,3.0
+N20192,30,Female,Single,BCA / B.Sc,Infrastructure & Cloud,Pune,3,7,7,0,2,3,13.58,0.89,7.0,55,Hybrid,5,,No,3.0,4.0,4.0,2.0
+N20193,30,Male,Single,M.Tech / MCA,Testing & QA,Kochi,3,6,0,3,0,2,12.93,1.17,7.4,41,Office,1,28.0,No,1.0,5.0,4.0,2.0
+N20194,31,Male,Married,B.E. / B.Tech,Infrastructure & Cloud,Bengaluru,4,10,5,2,3,3,26.52,1.06,12.6,43,Hybrid,19,19.0,No,5.0,2.0,,3.0
+N20195,23,Female,Single,B.E. / B.Tech,Data & AI,Bengaluru,2,2,1,1,1,2,8.72,0.79,4.2,46,Hybrid,8,33.0,No,3.0,1.0,3.0,3.0
+N20196,26,Male,Married,B.E. / B.Tech,Infrastructure & Cloud,Bengaluru,2,3,3,0,3,4,8.81,0.91,10.6,52,Remote,0,,No,3.0,5.0,4.0,3.0
+N20197,25,Male,Married,B.E. / B.Tech,Sales & Presales,Delhi NCR,1,2,1,1,1,3,6.37,1.15,7.7,51,Remote,0,20.0,No,1.0,3.0,4.0,5.0
+N20198,24,Female,Single,BCA / B.Sc,Application Development,Hyderabad,1,3,3,0,0,3,5.17,1.0,7.7,48,Hybrid,9,43.0,No,4.0,3.0,4.0,2.0
+N20199,27,Female,Married,B.E. / B.Tech,Application Development,Kochi,2,4,2,3,1,3,7.68,0.97,10.4,55,Remote,0,15.0,No,2.0,4.0,4.0,2.0
+N20200,23,Male,Single,BCA / B.Sc,Testing & QA,Bengaluru,1,2,1,2,1,3,4.23,0.92,12.2,49,Hybrid,5,6.0,No,4.0,4.0,5.0,3.0
+N20201,24,Male,Single,B.E. / B.Tech,Consulting & Business Analysis,Pune,1,1,0,1,0,2,4.64,0.9,9.6,48,Remote,0,21.0,No,2.0,2.0,2.0,5.0
+N20202,25,Male,Single,B.E. / B.Tech,Data & AI,Chennai,2,3,3,0,1,5,9.69,0.98,11.3,44,Office,8,13.0,No,2.0,5.0,3.0,2.0
+N20203,32,Male,Married,B.E. / B.Tech,Application Development,Pune,4,11,11,0,4,2,24.78,1.08,6.4,52,Remote,0,34.0,No,4.0,4.0,3.0,1.0
+N20204,32,Male,Single,B.E. / B.Tech,Consulting & Business Analysis,Hyderabad,4,10,2,2,1,3,33.25,1.33,8.2,42,Hybrid,5,11.0,Yes,3.0,2.0,4.0,2.0
+N20205,32,Male,Married,M.Tech / MCA,Consulting & Business Analysis,Delhi NCR,3,7,3,1,1,3,12.78,0.77,11.3,50,Remote,0,18.0,No,1.0,3.0,4.0,4.0
+N20206,32,Male,Single,M.Tech / MCA,Consulting & Business Analysis,Pune,3,7,2,5,1,3,16.93,1.06,12.0,51,Hybrid,4,13.0,No,5.0,2.0,3.0,3.0
+N20207,24,Female,Single,BCA / B.Sc,Application Development,Delhi NCR,2,3,1,1,1,4,12.14,1.37,10.6,48,Office,6,12.0,Yes,2.0,5.0,3.0,4.0
+N20208,24,Male,Single,MBA,Application Development,Bengaluru,1,1,0,1,0,2,4.0,0.79,2.9,53,Hybrid,3,16.0,No,1.0,5.0,3.0,5.0
+N20209,28,Female,Single,BCA / B.Sc,Sales & Presales,Pune,2,7,3,2,1,1,11.06,1.02,5.2,57,Office,8,39.0,No,5.0,4.0,3.0,3.0
+N20210,30,Female,Married,BCA / B.Sc,Sales & Presales,Chennai,3,8,8,0,0,5,18.78,1.16,13.9,44,Office,9,23.0,No,3.0,4.0,4.0,2.0
+N20211,26,Female,Single,BCA / B.Sc,Application Development,Delhi NCR,2,5,2,2,0,1,11.63,1.22,5.8,50,Hybrid,15,10.0,No,1.0,3.0,5.0,3.0
+N20212,40,Male,Married,BCA / B.Sc,Infrastructure & Cloud,Bengaluru,5,17,17,0,3,4,42.4,1.02,12.5,43,Office,4,47.0,No,4.0,2.0,4.0,5.0
+N20213,43,Female,Married,MBA,Application Development,Delhi NCR,5,18,3,8,0,3,40.59,1.02,9.3,49,Hybrid,18,13.0,No,3.0,4.0,4.0,4.0
+N20214,27,Male,Married,BCA / B.Sc,Testing & QA,Chennai,2,4,2,1,1,4,7.91,1.05,10.1,44,Hybrid,25,21.0,No,3.0,5.0,3.0,4.0
+N20215,31,Male,Married,B.E. / B.Tech,Application Development,Delhi NCR,3,8,1,2,1,2,21.17,1.35,4.3,44,Remote,0,22.0,No,4.0,4.0,4.0,4.0
+N20216,28,Male,Single,B.E. / B.Tech,Application Development,Pune,4,6,6,0,3,4,21.45,0.98,13.0,46,Remote,0,12.0,Yes,3.0,4.0,3.0,3.0
+N20217,49,Male,Married,M.Tech / MCA,Application Development,Hyderabad,5,24,10,5,1,4,51.54,1.08,9.7,50,Hybrid,7,2.0,Yes,5.0,3.0,4.0,5.0
+N20218,33,Female,Married,M.Tech / MCA,Support Functions,Delhi NCR,4,8,4,3,4,3,23.52,1.21,9.1,44,Hybrid,14,30.0,No,4.0,2.0,5.0,1.0
+N20219,37,Male,Married,B.E. / B.Tech,Infrastructure & Cloud,Hyderabad,5,15,15,0,2,2,28.84,0.78,5.6,46,Hybrid,8,6.0,No,2.0,3.0,4.0,2.0
+N20220,28,Female,Single,B.E. / B.Tech,Application Development,Bengaluru,3,7,7,0,3,2,15.97,1.02,4.8,53,Office,13,77.0,No,4.0,5.0,3.0,2.0
+N20221,23,Male,Single,B.E. / B.Tech,Testing & QA,Chennai,1,0,0,0,0,1,4.66,1.21,0.2,52,Hybrid,7,45.0,No,3.0,1.0,2.0,3.0
+N20222,34,Male,Married,B.E. / B.Tech,Infrastructure & Cloud,Delhi NCR,4,11,3,3,2,2,28.28,1.13,8.0,48,Hybrid,9,70.0,No,4.0,2.0,3.0,
+N20223,25,Male,Single,BCA / B.Sc,Data & AI,Delhi NCR,1,2,1,1,1,4,6.74,1.11,14.8,39,Hybrid,3,9.0,No,4.0,2.0,5.0,4.0
+N20224,25,Male,Single,B.E. / B.Tech,Infrastructure & Cloud,Hyderabad,2,4,4,0,4,3,10.74,1.12,5.6,38,Hybrid,13,53.0,No,5.0,3.0,5.0,4.0
+N20225,32,Female,Married,BCA / B.Sc,Testing & QA,Chennai,2,9,9,0,0,3,10.11,1.12,11.6,45,Remote,0,26.0,No,4.0,5.0,3.0,4.0
+N20226,33,Female,Married,B.E. / B.Tech,Application Development,Chennai,4,12,4,4,4,3,26.02,1.13,4.1,50,Hybrid,13,11.0,No,3.0,3.0,2.0,3.0
+N20227,31,Male,Married,MBA,Infrastructure & Cloud,Hyderabad,2,6,6,0,2,2,10.34,1.0,8.4,42,Office,4,18.0,Yes,3.0,5.0,1.0,2.0
+N20228,26,Male,Single,B.E. / B.Tech,Support Functions,Chennai,2,3,2,2,2,4,6.62,0.94,10.6,49,Office,4,7.0,No,2.0,,4.0,2.0
+N20229,26,Male,Single,B.E. / B.Tech,Infrastructure & Cloud,Kochi,1,3,2,2,1,3,4.98,1.05,9.3,43,Remote,0,9.0,No,2.0,3.0,5.0,2.0
+N20230,39,Female,Married,M.Tech / MCA,Sales & Presales,Hyderabad,4,14,9,1,1,3,32.12,1.11,8.1,55,Hybrid,24,20.0,No,2.0,5.0,1.0,5.0
+N20231,33,Male,Single,MBA,Application Development,Bengaluru,3,8,8,0,1,3,14.86,0.91,14.2,54,Hybrid,15,51.0,No,3.0,5.0,3.0,3.0
+N20232,29,Male,Single,B.E. / B.Tech,Application Development,Pune,3,7,2,2,2,4,15.19,1.04,11.1,51,Office,27,42.0,No,3.0,2.0,1.0,1.0
+N20233,25,Male,Single,BCA / B.Sc,Sales & Presales,Delhi NCR,1,2,1,1,1,3,6.3,1.13,5.0,44,Hybrid,2,27.0,No,3.0,4.0,3.0,2.0
+N20234,29,Female,Married,B.E. / B.Tech,Infrastructure & Cloud,Pune,3,7,7,0,3,3,11.36,0.74,9.7,55,Hybrid,12,63.0,No,5.0,3.0,4.0,5.0
+N20235,27,Male,Married,M.Tech / MCA,Infrastructure & Cloud,Kochi,2,3,0,2,0,3,7.47,0.93,12.1,46,Hybrid,12,18.0,No,1.0,2.0,4.0,5.0
+N20236,31,Male,Married,B.E. / B.Tech,Testing & QA,Kochi,3,8,8,0,1,2,11.28,0.94,4.4,45,Hybrid,14,18.0,No,2.0,4.0,2.0,1.0
+N20237,28,Male,Married,B.E. / B.Tech,Application Development,Chennai,3,6,4,3,2,4,17.4,1.28,13.8,47,Hybrid,4,12.0,No,3.0,2.0,3.0,5.0
+N20238,29,Male,Single,M.Tech / MCA,Data & AI,Chennai,2,5,5,0,2,4,10.03,0.94,7.2,39,Office,9,29.0,No,4.0,4.0,4.0,2.0
+N20239,27,Female,Single,B.E. / B.Tech,Testing & QA,Bengaluru,3,6,2,3,0,4,16.87,1.27,14.6,50,Office,6,40.0,No,4.0,5.0,4.0,4.0
+N20240,35,Male,Married,B.E. / B.Tech,Testing & QA,Hyderabad,4,13,13,0,3,2,20.71,0.93,4.2,52,Hybrid,2,3.0,No,3.0,2.0,3.0,1.0
+N20241,28,Male,Single,B.E. / B.Tech,Consulting & Business Analysis,Delhi NCR,2,5,3,1,0,3,10.77,1.03,10.7,52,Office,43,4.0,No,3.0,4.0,2.0,4.0
+N20242,34,Male,Married,BCA / B.Sc,Support Functions,Hyderabad,4,13,8,2,0,1,21.78,1.01,5.5,42,Office,10,34.0,No,3.0,1.0,4.0,2.0
+N20243,28,Male,Single,B.E. / B.Tech,Support Functions,Bengaluru,4,6,4,1,2,2,20.58,1.02,8.9,40,Office,4,18.0,No,5.0,3.0,3.0,5.0
+N20244,25,Female,Married,BCA / B.Sc,Infrastructure & Cloud,Bengaluru,1,3,0,3,0,2,6.02,1.05,9.3,44,Office,6,4.0,No,2.0,3.0,3.0,4.0
+N20245,31,Male,Married,B.E. / B.Tech,Application Development,Bengaluru,3,8,4,1,1,3,16.09,0.99,10.6,55,Hybrid,30,48.0,No,2.0,4.0,2.0,3.0
+N20246,28,Male,Single,B.E. / B.Tech,Application Development,Pune,2,7,7,0,4,4,8.14,0.83,9.6,53,Remote,0,25.0,No,4.0,3.0,2.0,3.0
+N20247,26,Female,Single,M.Tech / MCA,Infrastructure & Cloud,Kochi,2,3,0,5,0,3,10.22,1.27,7.9,46,Remote,0,24.0,No,3.0,4.0,5.0,3.0
+N20248,30,Male,Single,B.E. / B.Tech,Application Development,Hyderabad,3,9,3,3,3,3,15.78,0.98,7.7,44,Hybrid,9,38.0,No,3.0,4.0,4.0,3.0
+N20249,29,Male,Married,B.E. / B.Tech,Application Development,Delhi NCR,2,7,3,1,1,3,9.18,0.9,9.5,41,Hybrid,2,20.0,No,4.0,2.0,3.0,3.0
+N20250,33,Male,Married,B.E. / B.Tech,Application Development,Bengaluru,5,12,2,4,2,4,33.24,0.91,10.1,46,Office,6,19.0,No,4.0,4.0,2.0,4.0
+N20251,28,Male,Married,B.E. / B.Tech,Support Functions,Delhi NCR,3,6,2,1,1,2,13.34,1.08,5.7,40,Office,12,27.0,No,2.0,5.0,4.0,4.0
+N20252,25,Male,Married,BCA / B.Sc,Application Development,Kochi,1,2,2,0,1,3,4.5,1.03,10.4,54,Office,20,15.0,No,3.0,,3.0,4.0
+N20253,37,Female,Married,B.E. / B.Tech,Application Development,Pune,5,16,6,4,6,4,33.44,0.95,14.8,39,Hybrid,3,21.0,No,5.0,1.0,3.0,1.0
+N20254,26,Male,Single,B.E. / B.Tech,Support Functions,Hyderabad,2,4,4,0,3,3,6.16,0.8,8.5,43,Hybrid,15,10.0,No,3.0,4.0,3.0,3.0
+N20255,24,Female,Single,B.E. / B.Tech,Data & AI,Delhi NCR,1,2,2,0,0,3,6.37,1.05,9.3,54,Remote,0,28.0,No,5.0,4.0,3.0,4.0
+N20256,30,Male,Married,M.Tech / MCA,Data & AI,Bengaluru,1,5,5,0,1,3,5.74,0.82,9.1,46,Hybrid,19,40.0,No,2.0,,4.0,1.0
+N20257,26,Female,Single,B.E. / B.Tech,Testing & QA,Kochi,1,3,2,1,2,3,4.38,1.1,9.3,45,Hybrid,7,32.0,No,3.0,5.0,5.0,2.0
+N20258,27,Female,Married,B.E. / B.Tech,Support Functions,Delhi NCR,2,4,0,1,0,4,6.06,0.78,13.0,38,Hybrid,3,18.0,No,5.0,3.0,4.0,3.0
+N20259,25,Female,Single,MBA,Support Functions,Kochi,1,2,2,0,2,2,4.28,1.15,6.9,48,Hybrid,13,17.0,No,4.0,5.0,1.0,3.0
+N20260,23,Male,Single,BCA / B.Sc,Infrastructure & Cloud,Delhi NCR,1,2,1,1,1,1,5.9,1.11,5.3,46,Office,3,30.0,Yes,1.0,4.0,3.0,4.0
+N20261,33,Male,Single,B.E. / B.Tech,Support Functions,Pune,4,10,10,0,1,4,15.83,0.85,11.6,39,Hybrid,6,21.0,No,5.0,5.0,4.0,4.0
+N20262,29,Female,Married,B.E. / B.Tech,Infrastructure & Cloud,Chennai,2,6,4,4,2,4,9.01,0.93,7.7,51,Office,5,21.0,No,3.0,4.0,2.0,2.0
+N20263,23,Male,Married,B.E. / B.Tech,Testing & QA,Pune,1,2,0,1,0,2,4.16,0.97,6.5,46,Office,2,29.0,No,4.0,5.0,4.0,3.0
+N20264,28,Male,Married,M.Tech / MCA,Consulting & Business Analysis,Hyderabad,3,3,2,1,2,5,17.83,1.12,15.5,40,Hybrid,2,28.0,Yes,3.0,3.0,4.0,4.0
+N20265,28,Male,Single,MBA,Data & AI,Kochi,2,4,1,2,1,3,9.65,1.01,7.6,48,Hybrid,14,16.0,No,2.0,4.0,2.0,4.0
+N20266,27,Male,Married,B.E. / B.Tech,Application Development,Bengaluru,2,5,2,2,0,3,12.63,1.27,10.9,52,Remote,0,57.0,Yes,1.0,4.0,1.0,5.0
+N20267,27,Male,Single,BCA / B.Sc,Infrastructure & Cloud,Bengaluru,3,6,3,3,3,3,15.07,0.95,6.9,44,Hybrid,11,6.0,No,4.0,3.0,3.0,5.0
+N20268,39,Male,Married,M.Tech / MCA,Application Development,Kochi,5,15,2,3,0,4,35.48,1.16,11.0,56,Hybrid,19,14.0,Yes,1.0,4.0,1.0,4.0
+N20269,31,Male,Married,B.E. / B.Tech,Sales & Presales,Kochi,3,9,3,4,0,3,19.49,1.26,8.7,43,Hybrid,15,34.0,No,5.0,3.0,4.0,4.0
+N20270,27,Male,Single,B.E. / B.Tech,Infrastructure & Cloud,Bengaluru,3,6,2,5,2,4,15.16,0.95,7.4,57,Office,31,20.0,No,4.0,5.0,2.0,2.0
+N20271,26,Male,Single,BCA / B.Sc,Application Development,Kochi,2,4,2,1,2,3,8.86,1.11,7.3,45,Hybrid,11,17.0,No,3.0,2.0,4.0,4.0
+N20272,24,Male,Single,M.Tech / MCA,Support Functions,Delhi NCR,1,1,0,1,0,3,3.74,0.9,6.4,54,Hybrid,8,66.0,No,3.0,4.0,1.0,4.0
+N20273,26,Male,Single,B.E. / B.Tech,Support Functions,Delhi NCR,2,5,5,0,0,4,5.63,0.69,10.9,44,Office,6,6.0,No,5.0,1.0,4.0,5.0
+N20274,24,Female,Single,B.E. / B.Tech,Data & AI,Pune,1,3,2,1,2,3,6.44,1.06,9.8,45,Office,4,13.0,No,5.0,4.0,3.0,
+N20275,31,Male,Married,M.Tech / MCA,Testing & QA,Hyderabad,3,8,8,0,5,5,12.88,0.94,10.0,42,Hybrid,12,10.0,No,5.0,3.0,,1.0
+N20276,27,Male,Single,B.E. / B.Tech,Infrastructure & Cloud,Bengaluru,2,5,5,0,3,3,10.62,1.02,7.4,45,Hybrid,6,28.0,No,2.0,3.0,4.0,2.0
+N20277,29,Female,Single,B.E. / B.Tech,Application Development,Hyderabad,4,6,4,3,1,4,19.15,0.85,12.1,40,Hybrid,17,26.0,No,5.0,3.0,5.0,4.0
+N20278,42,Male,Married,B.E. / B.Tech,Application Development,Hyderabad,5,21,2,9,2,4,45.67,1.05,13.6,44,Hybrid,10,22.0,No,2.0,4.0,5.0,4.0
+N20279,24,Female,Single,B.E. / B.Tech,Application Development,Bengaluru,1,1,0,2,0,3,4.24,0.84,11.2,53,Hybrid,17,24.0,No,3.0,3.0,1.0,4.0
+N20280,27,Male,Married,M.Tech / MCA,Testing & QA,Bengaluru,2,2,1,3,1,2,7.69,0.95,6.1,42,Hybrid,12,12.0,No,4.0,5.0,2.0,3.0
+N20281,37,Female,Married,BCA / B.Sc,Consulting & Business Analysis,Bengaluru,5,16,4,3,4,4,50.23,1.2,11.2,54,Hybrid,8,36.0,No,3.0,,4.0,1.0
+N20282,26,Male,Married,B.E. / B.Tech,Application Development,Pune,2,3,2,1,2,3,7.02,0.83,10.6,46,Hybrid,7,29.0,No,2.0,2.0,2.0,4.0
+N20283,28,Female,Single,B.E. / B.Tech,Application Development,Delhi NCR,2,5,0,2,0,1,11.11,1.16,5.0,48,Hybrid,9,41.0,No,2.0,1.0,3.0,4.0
+N20284,27,Male,Single,B.E. / B.Tech,Data & AI,Pune,2,5,3,1,2,2,9.16,0.83,9.0,47,Office,9,12.0,No,1.0,5.0,5.0,3.0
+N20285,23,Male,Single,B.E. / B.Tech,Sales & Presales,Pune,1,2,2,0,1,4,5.52,1.03,8.9,44,Hybrid,18,23.0,No,4.0,4.0,3.0,3.0
+N20286,23,Male,Single,B.E. / B.Tech,Sales & Presales,Delhi NCR,1,0,0,0,0,5,4.45,0.86,14.9,53,Office,4,8.0,No,3.0,3.0,2.0,3.0
+N20287,29,Male,Married,MBA,Consulting & Business Analysis,Delhi NCR,3,6,2,2,2,2,13.68,0.85,7.6,45,Hybrid,2,35.0,No,4.0,4.0,4.0,4.0
+N20288,26,Male,Single,B.E. / B.Tech,Support Functions,Hyderabad,2,4,0,2,0,4,6.2,0.8,13.3,40,Hybrid,10,11.0,No,5.0,1.0,5.0,5.0
+N20289,23,Male,Single,B.E. / B.Tech,Infrastructure & Cloud,Pune,1,2,2,0,2,3,5.25,1.03,4.4,54,Remote,0,18.0,No,1.0,3.0,4.0,3.0
+N20290,29,Female,Married,M.Tech / MCA,Consulting & Business Analysis,Kochi,3,6,2,3,2,5,10.96,0.79,14.0,45,Office,10,5.0,No,4.0,4.0,3.0,3.0
+N20291,27,Male,Married,B.E. / B.Tech,Testing & QA,Bengaluru,2,5,2,4,2,3,9.09,1.04,10.7,40,Hybrid,9,59.0,No,5.0,2.0,4.0,5.0
+N20292,26,Male,Single,B.E. / B.Tech,Testing & QA,Pune,2,4,2,1,0,4,7.67,0.99,13.4,44,Hybrid,28,5.0,No,3.0,2.0,4.0,5.0
+N20293,30,Male,Married,M.Tech / MCA,Support Functions,Delhi NCR,4,7,2,1,2,2,14.7,0.76,8.3,46,Hybrid,4,8.0,No,3.0,2.0,4.0,3.0
+N20294,28,Male,Married,B.E. / B.Tech,Testing & QA,Hyderabad,2,7,2,2,2,4,8.58,0.96,7.1,44,Hybrid,7,25.0,No,4.0,3.0,4.0,3.0
+N20295,28,Female,Single,MBA,Consulting & Business Analysis,Chennai,2,3,3,0,2,3,7.49,0.83,7.5,49,Office,23,52.0,Yes,3.0,3.0,2.0,3.0
+N20296,26,Female,Single,B.E. / B.Tech,Infrastructure & Cloud,Delhi NCR,2,4,0,2,0,3,10.63,1.1,10.1,50,Hybrid,5,40.0,No,2.0,4.0,4.0,4.0
+N20297,30,Male,Married,B.E. / B.Tech,Application Development,Chennai,3,7,3,2,2,3,14.5,1.03,7.8,52,Hybrid,10,11.0,Yes,2.0,4.0,3.0,2.0
+N20298,27,Male,Single,M.Tech / MCA,Application Development,Pune,1,2,1,2,1,5,6.17,1.27,11.2,55,Office,14,15.0,No,1.0,3.0,1.0,3.0
+N20299,24,Male,Single,B.E. / B.Tech,Infrastructure & Cloud,Chennai,2,3,1,1,1,3,9.32,1.08,7.2,53,Hybrid,9,33.0,No,4.0,4.0,2.0,4.0
+N20300,25,Male,Single,BCA / B.Sc,Data & AI,Chennai,3,4,4,0,2,4,15.76,0.97,11.0,48,Office,12,4.0,No,3.0,4.0,2.0,3.0
+N20301,27,Female,Single,MBA,Consulting & Business Analysis,Hyderabad,1,3,1,1,1,3,6.27,1.1,9.8,44,Hybrid,11,51.0,No,4.0,5.0,2.0,4.0
+N20302,39,Male,Married,BCA / B.Sc,Application Development,Bengaluru,5,18,6,5,3,1,41.62,1.01,3.6,47,Hybrid,12,24.0,No,2.0,4.0,3.0,3.0
+N20303,31,Female,Married,B.E. / B.Tech,Application Development,Kochi,4,10,5,6,1,3,18.82,0.95,7.4,41,Hybrid,18,28.0,No,4.0,5.0,4.0,2.0
+N20304,23,Male,Single,B.E. / B.Tech,Infrastructure & Cloud,Pune,1,2,1,1,0,4,5.7,1.12,13.1,44,Remote,0,64.0,No,4.0,4.0,5.0,5.0
+N20305,23,Male,Single,B.E. / B.Tech,Application Development,Hyderabad,1,2,1,1,0,3,5.34,1.07,6.8,51,Hybrid,4,22.0,No,2.0,3.0,2.0,3.0
+N20306,30,Male,Single,M.Tech / MCA,Application Development,Bengaluru,3,7,2,3,1,4,17.2,1.09,14.3,48,Hybrid,13,19.0,No,3.0,3.0,5.0,5.0
+N20307,26,Male,Single,BCA / B.Sc,Infrastructure & Cloud,Hyderabad,2,3,3,0,3,3,7.4,0.8,7.9,44,Office,18,1.0,Yes,1.0,2.0,,2.0
+N20308,24,Female,Married,B.E. / B.Tech,Testing & QA,Pune,2,3,0,1,0,4,7.7,1.03,13.1,47,Office,1,36.0,No,4.0,2.0,2.0,5.0
+N20309,28,Male,Single,B.E. / B.Tech,Testing & QA,Pune,3,7,4,3,0,5,14.46,1.13,13.3,41,Office,13,13.0,No,5.0,4.0,4.0,3.0
+N20310,32,Female,Single,B.E. / B.Tech,Application Development,Hyderabad,3,9,9,0,1,3,15.87,0.98,14.2,52,Hybrid,2,3.0,No,4.0,4.0,4.0,3.0
+N20311,29,Male,Married,M.Tech / MCA,Application Development,Bengaluru,3,6,0,4,0,2,17.44,1.15,8.9,47,Office,5,22.0,No,2.0,2.0,2.0,5.0
+N20312,25,Male,Single,BCA / B.Sc,Sales & Presales,Kochi,1,4,2,1,2,3,5.82,1.13,11.2,57,Office,14,30.0,No,3.0,2.0,3.0,3.0
+N20313,27,Male,Married,BCA / B.Sc,Infrastructure & Cloud,Bengaluru,2,6,6,0,2,4,10.61,0.98,9.2,42,Office,3,97.0,No,5.0,4.0,5.0,3.0
+N20314,27,Male,Single,MBA,Sales & Presales,Delhi NCR,1,2,1,1,1,3,6.65,1.2,8.8,44,Hybrid,4,7.0,No,3.0,2.0,4.0,3.0
+N20315,29,Male,Married,M.Tech / MCA,Sales & Presales,Bengaluru,2,4,1,1,1,5,9.52,0.91,13.6,46,Office,14,55.0,No,5.0,5.0,2.0,4.0
+N20316,22,Female,Single,B.E. / B.Tech,Application Development,Pune,1,1,1,0,1,3,5.16,1.1,6.7,48,Hybrid,9,14.0,No,4.0,5.0,3.0,3.0
+N20317,28,Male,Married,B.E. / B.Tech,Testing & QA,Delhi NCR,1,5,1,1,1,4,5.25,1.06,13.4,46,Hybrid,8,50.0,No,4.0,4.0,4.0,5.0
+N20318,28,Male,Married,BCA / B.Sc,Infrastructure & Cloud,Chennai,3,6,3,1,1,4,13.77,0.97,14.8,47,Office,10,35.0,No,4.0,3.0,2.0,4.0
+N20319,25,Male,Single,B.E. / B.Tech,Application Development,Chennai,1,2,2,0,1,5,4.75,1.01,12.6,53,Hybrid,25,5.0,No,4.0,4.0,2.0,5.0
+N20320,32,Male,Single,BCA / B.Sc,Application Development,Bengaluru,3,9,9,0,2,2,15.79,0.93,5.0,50,Office,5,18.0,No,2.0,4.0,3.0,3.0
+N20321,31,Female,Married,BCA / B.Sc,Sales & Presales,Delhi NCR,3,9,5,2,4,4,14.68,0.82,13.7,41,Hybrid,32,27.0,No,3.0,3.0,3.0,1.0
+N20322,25,Male,Single,B.E. / B.Tech,Consulting & Business Analysis,Chennai,1,2,1,1,1,3,4.67,0.9,10.1,47,Hybrid,3,9.0,No,3.0,3.0,4.0,2.0
+N20323,31,Female,Married,B.E. / B.Tech,Testing & QA,Kochi,4,10,2,5,0,5,20.33,1.17,14.9,38,Hybrid,10,56.0,No,5.0,2.0,5.0,3.0
+N20324,31,Female,Married,B.E. / B.Tech,Data & AI,Kochi,3,9,5,4,1,2,14.74,0.87,6.7,55,Remote,0,14.0,No,2.0,4.0,4.0,2.0
+N20325,26,Female,Single,M.Tech / MCA,Infrastructure & Cloud,Chennai,2,3,1,3,1,4,10.16,1.17,9.8,44,Hybrid,13,19.0,No,5.0,3.0,5.0,3.0
+N20326,35,Male,Married,MBA,Consulting & Business Analysis,Delhi NCR,4,11,7,3,2,3,27.94,1.07,7.5,50,Hybrid,21,8.0,No,1.0,3.0,3.0,4.0
+N20327,28,Female,Single,B.E. / B.Tech,Application Development,Kochi,3,6,6,0,1,2,12.66,1.0,7.4,45,Office,11,24.0,No,4.0,,3.0,4.0
+N20328,41,Female,Married,BCA / B.Sc,Testing & QA,Chennai,5,19,11,5,1,5,31.49,0.94,14.4,44,Office,8,15.0,No,5.0,4.0,3.0,5.0
+N20329,25,Female,Single,B.E. / B.Tech,Sales & Presales,Pune,1,2,2,0,0,1,6.46,1.21,2.1,40,Office,21,18.0,No,4.0,2.0,4.0,2.0
+N20330,31,Male,Married,MBA,Consulting & Business Analysis,Pune,3,8,2,2,2,3,18.24,1.1,10.9,46,Hybrid,11,30.0,No,5.0,4.0,3.0,2.0
+N20331,27,Male,Single,M.Tech / MCA,Application Development,Pune,2,4,2,2,2,4,10.79,1.22,10.9,46,Office,18,37.0,No,4.0,2.0,4.0,4.0
+N20332,25,Female,Single,B.E. / B.Tech,Sales & Presales,Chennai,3,4,1,1,0,3,17.76,1.19,11.5,50,Hybrid,7,28.0,No,,3.0,5.0,5.0
+N20333,35,Male,Single,B.E. / B.Tech,Testing & QA,Chennai,4,12,12,0,1,3,17.28,0.85,10.2,52,Office,6,21.0,No,5.0,3.0,3.0,3.0
+N20334,31,Male,Single,M.Tech / MCA,Data & AI,Bengaluru,3,8,5,4,4,3,18.63,0.95,10.5,54,Hybrid,16,19.0,No,5.0,2.0,4.0,1.0
+N20335,28,Male,Married,B.E. / B.Tech,Data & AI,Bengaluru,2,5,2,1,1,3,12.03,1.01,9.9,59,Office,6,8.0,No,3.0,3.0,2.0,4.0
+N20336,26,Male,Single,B.E. / B.Tech,Testing & QA,Hyderabad,2,5,4,1,0,3,8.98,1.08,10.1,38,Hybrid,9,22.0,No,4.0,3.0,3.0,4.0
+N20337,26,Male,Married,BCA / B.Sc,Consulting & Business Analysis,Hyderabad,2,3,1,1,1,2,8.57,0.89,6.5,58,Hybrid,9,13.0,No,2.0,3.0,4.0,3.0
+N20338,24,Female,Single,BCA / B.Sc,Testing & QA,Chennai,1,2,1,2,1,3,3.38,0.81,6.5,49,Office,14,13.0,No,3.0,3.0,3.0,2.0
+N20339,23,Male,Single,BCA / B.Sc,Support Functions,Kochi,1,2,2,0,2,3,3.59,0.97,7.9,46,Hybrid,25,39.0,No,5.0,3.0,3.0,3.0
+N20340,24,Male,Single,BCA / B.Sc,Support Functions,Bengaluru,2,2,0,2,0,4,6.6,0.85,12.6,42,Office,22,68.0,No,5.0,2.0,3.0,5.0
+N20341,25,Female,Married,B.E. / B.Tech,Sales & Presales,Delhi NCR,2,3,3,0,2,5,8.47,0.87,15.1,48,Hybrid,6,11.0,No,3.0,5.0,2.0,4.0
+N20342,36,Female,Married,MBA,Sales & Presales,Hyderabad,3,11,11,0,0,4,17.45,0.92,13.9,51,Remote,0,6.0,No,3.0,5.0,4.0,4.0
+N20343,28,Male,Single,B.E. / B.Tech,Application Development,Chennai,3,6,6,0,1,3,13.36,0.98,6.2,49,Office,2,17.0,No,3.0,3.0,4.0,4.0
+N20344,28,Female,Single,B.E. / B.Tech,Data & AI,Bengaluru,3,7,5,3,4,4,23.08,1.22,11.8,42,Office,12,24.0,No,3.0,4.0,4.0,2.0
+N20345,24,Male,Single,B.E. / B.Tech,Consulting & Business Analysis,Chennai,1,3,1,1,1,3,4.69,0.87,9.8,43,Hybrid,6,19.0,No,3.0,3.0,3.0,2.0
+N20346,35,Female,Married,M.Tech / MCA,Infrastructure & Cloud,Pune,4,10,4,1,4,4,17.95,0.78,14.1,43,Hybrid,13,59.0,No,5.0,2.0,2.0,1.0
+N20347,25,Male,Single,BCA / B.Sc,Infrastructure & Cloud,Delhi NCR,2,4,4,0,3,3,10.24,1.06,12.6,44,Office,17,16.0,No,3.0,3.0,5.0,2.0
+N20348,28,Male,Single,M.Tech / MCA,Application Development,Bengaluru,2,4,4,0,4,3,7.44,0.78,6.0,41,Hybrid,2,9.0,No,1.0,5.0,4.0,2.0
+N20349,24,Male,Single,B.E. / B.Tech,Application Development,Pune,1,2,2,0,0,2,5.13,1.06,7.2,43,Remote,0,3.0,Yes,4.0,3.0,4.0,3.0
+N20350,33,Male,Married,MBA,Consulting & Business Analysis,Delhi NCR,2,8,3,5,2,3,9.08,0.78,8.1,53,Remote,0,17.0,No,3.0,1.0,4.0,3.0
+N20351,23,Male,Single,BCA / B.Sc,Application Development,Chennai,1,1,0,1,0,3,4.08,0.9,7.2,51,Hybrid,7,27.0,Yes,4.0,3.0,3.0,3.0
+N20352,28,Female,Single,MBA,Data & AI,Bengaluru,3,3,2,1,1,3,20.43,1.13,9.4,44,Office,25,6.0,No,2.0,3.0,4.0,2.0
+N20353,25,Female,Single,B.E. / B.Tech,Application Development,Delhi NCR,1,2,0,3,0,3,4.21,0.83,11.9,43,Remote,0,29.0,No,4.0,5.0,3.0,5.0
+N20354,32,Female,Single,B.E. / B.Tech,Testing & QA,Bengaluru,4,10,7,2,3,4,19.67,0.94,8.8,39,Hybrid,27,20.0,No,4.0,4.0,4.0,4.0
+N20355,30,Male,Married,B.E. / B.Tech,Application Development,Bengaluru,3,9,5,2,0,5,17.5,1.03,13.8,46,Hybrid,5,8.0,No,3.0,3.0,5.0,4.0
+N20356,27,Male,Single,M.Tech / MCA,Data & AI,Bengaluru,2,3,1,1,1,3,9.34,0.85,10.3,38,Office,14,12.0,No,4.0,2.0,5.0,3.0
+N20357,30,Male,Single,B.E. / B.Tech,Application Development,Delhi NCR,3,9,5,1,1,3,16.84,1.03,6.7,50,Office,11,23.0,No,2.0,2.0,1.0,3.0
+N20358,27,Male,Single,B.E. / B.Tech,Testing & QA,Delhi NCR,3,4,2,1,1,3,15.17,1.18,9.7,46,Office,16,21.0,No,4.0,4.0,4.0,5.0
+N20359,25,Male,Single,B.E. / B.Tech,Application Development,Delhi NCR,1,2,1,2,1,3,5.07,1.0,6.8,43,Hybrid,4,17.0,No,5.0,1.0,4.0,
+N20360,27,Male,Single,B.E. / B.Tech,Infrastructure & Cloud,Chennai,2,6,4,1,1,4,9.34,0.96,11.5,40,Hybrid,8,15.0,No,3.0,2.0,5.0,4.0
+N20361,26,Female,Married,B.E. / B.Tech,Data & AI,Delhi NCR,1,4,4,0,1,2,7.36,1.13,6.0,42,Remote,0,37.0,No,3.0,3.0,5.0,3.0
+N20362,26,Male,Single,B.E. / B.Tech,Application Development,Kochi,2,3,2,1,2,3,6.36,0.83,11.4,52,Hybrid,37,25.0,No,4.0,5.0,3.0,
+N20363,26,Male,Single,MBA,Consulting & Business Analysis,Pune,1,1,1,0,1,3,5.62,1.09,10.2,51,Hybrid,6,24.0,No,5.0,4.0,4.0,3.0
+N20364,27,Female,Married,B.E. / B.Tech,Consulting & Business Analysis,Chennai,2,4,2,1,2,3,9.53,1.01,7.8,48,Hybrid,11,20.0,No,3.0,3.0,4.0,2.0
+N20365,27,Male,Single,BCA / B.Sc,Support Functions,Kochi,2,5,3,1,2,4,7.64,1.09,10.8,45,Office,18,11.0,No,4.0,3.0,2.0,3.0
+N20366,25,Male,Single,B.E. / B.Tech,Testing & QA,Pune,1,2,1,2,1,3,4.34,1.01,6.5,47,Remote,0,10.0,No,4.0,4.0,5.0,3.0
+N20367,32,Female,Married,B.E. / B.Tech,Sales & Presales,Bengaluru,3,9,9,0,6,3,14.15,0.76,10.1,51,Office,3,24.0,No,2.0,4.0,3.0,1.0
+N20368,25,Male,Single,B.E. / B.Tech,Application Development,Kochi,1,4,3,1,2,3,5.04,1.07,4.1,40,Office,10,17.0,No,2.0,,2.0,3.0
+N20369,38,Male,Married,BCA / B.Sc,Support Functions,Bengaluru,5,15,6,9,3,4,32.02,1.03,13.2,44,Office,15,55.0,No,5.0,5.0,4.0,3.0
+N20370,24,Male,Single,B.E. / B.Tech,Application Development,Pune,2,2,2,0,2,3,7.62,0.9,6.6,46,Hybrid,12,83.0,No,5.0,3.0,5.0,4.0
+N20371,32,Female,Married,M.Tech / MCA,Testing & QA,Kochi,3,7,3,4,0,5,9.14,0.79,12.1,48,Hybrid,4,10.0,No,3.0,3.0,4.0,4.0
+N20372,29,Male,Single,BCA / B.Sc,Application Development,Chennai,3,7,2,3,0,3,14.84,1.05,9.2,44,Remote,0,37.0,Yes,4.0,3.0,4.0,5.0
+N20373,28,Male,Married,MBA,Consulting & Business Analysis,Pune,2,5,4,1,2,1,10.48,1.04,3.1,46,Office,18,86.0,No,4.0,3.0,3.0,4.0
+N20374,26,Male,Single,B.E. / B.Tech,Infrastructure & Cloud,Pune,2,5,2,4,0,3,7.64,0.79,6.7,48,Hybrid,7,38.0,No,4.0,3.0,3.0,4.0
+N20375,38,Male,Married,M.Tech / MCA,Support Functions,Bengaluru,4,15,15,0,2,3,17.04,0.7,8.3,47,Hybrid,7,10.0,No,5.0,2.0,3.0,2.0
+N20376,29,Female,Single,B.E. / B.Tech,Application Development,Pune,3,6,6,0,1,3,9.22,0.66,11.7,43,Office,19,32.0,No,3.0,3.0,5.0,
+N20377,25,Male,Single,M.Tech / MCA,Sales & Presales,Chennai,1,1,1,0,1,5,5.15,1.03,12.8,51,Hybrid,2,58.0,No,,3.0,3.0,5.0
+N20378,27,Female,Single,BCA / B.Sc,Testing & QA,Pune,2,5,2,3,1,2,8.43,1.04,2.8,45,Hybrid,3,42.0,No,3.0,3.0,5.0,3.0
+N20379,29,Female,Single,B.E. / B.Tech,Application Development,Chennai,3,7,5,2,5,3,12.75,0.9,11.6,43,Office,24,31.0,No,3.0,3.0,2.0,3.0
+N20380,23,Male,Single,B.E. / B.Tech,Data & AI,Kochi,1,1,1,0,1,2,5.49,1.09,3.9,47,Hybrid,9,9.0,No,4.0,4.0,2.0,3.0
+N20381,23,Male,Single,BCA / B.Sc,Application Development,Chennai,2,2,0,1,0,3,11.66,1.41,7.6,44,Hybrid,7,14.0,No,3.0,2.0,5.0,5.0
+N20382,28,Male,Single,BCA / B.Sc,Infrastructure & Cloud,Chennai,3,6,3,2,1,2,13.1,0.92,8.1,42,Hybrid,17,9.0,No,2.0,1.0,,4.0
+N20383,24,Male,Single,B.E. / B.Tech,Testing & QA,Delhi NCR,2,3,3,0,0,4,6.47,0.83,11.6,54,Hybrid,19,16.0,No,3.0,4.0,4.0,5.0
+N20384,27,Male,Married,B.E. / B.Tech,Application Development,Pune,3,6,2,3,2,4,16.96,1.21,12.0,49,Office,6,40.0,No,5.0,4.0,3.0,5.0
+N20385,26,Female,Single,B.E. / B.Tech,Testing & QA,Hyderabad,2,3,3,0,2,3,5.57,0.72,9.0,41,Office,5,13.0,No,2.0,2.0,4.0,3.0
+N20386,27,Male,Married,M.Tech / MCA,Application Development,Delhi NCR,1,2,1,2,1,3,3.71,0.73,7.6,51,Office,33,31.0,No,4.0,2.0,2.0,2.0
+N20387,33,Female,Married,B.E. / B.Tech,Application Development,Delhi NCR,4,11,7,5,6,5,25.9,1.09,15.0,49,Hybrid,7,40.0,No,3.0,3.0,5.0,2.0
+N20388,33,Female,Married,B.E. / B.Tech,Support Functions,Kochi,4,10,6,5,4,1,15.91,0.95,3.7,45,Hybrid,5,6.0,No,5.0,4.0,5.0,1.0
+N20389,35,Male,Married,B.E. / B.Tech,Infrastructure & Cloud,Bengaluru,4,14,14,0,2,3,20.13,0.7,5.5,48,Hybrid,13,31.0,No,1.0,3.0,4.0,2.0
+N20390,24,Male,Single,B.E. / B.Tech,Application Development,Pune,2,3,1,2,1,2,8.07,0.95,7.1,41,Hybrid,8,28.0,No,4.0,3.0,4.0,1.0
+N20391,33,Male,Married,B.E. / B.Tech,Consulting & Business Analysis,Bengaluru,4,12,6,2,5,2,27.01,0.96,5.6,40,Hybrid,2,,No,4.0,1.0,1.0,3.0
+N20392,23,Male,Married,B.E. / B.Tech,Testing & QA,Pune,1,1,1,0,0,3,3.92,0.95,10.0,46,Hybrid,9,28.0,No,2.0,3.0,4.0,5.0
+N20393,34,Male,Married,B.E. / B.Tech,Infrastructure & Cloud,Pune,4,11,2,3,1,2,25.92,1.08,6.4,40,Hybrid,9,46.0,Yes,2.0,3.0,3.0,2.0
+N20394,30,Male,Married,BCA / B.Sc,Testing & QA,Bengaluru,3,9,9,0,1,2,12.34,0.83,3.9,44,Hybrid,7,7.0,No,3.0,4.0,4.0,3.0
+N20395,24,Male,Single,B.E. / B.Tech,Data & AI,Kochi,1,1,0,1,0,4,4.02,0.8,8.6,38,Hybrid,11,2.0,Yes,3.0,4.0,5.0,3.0
+N20396,28,Female,Married,M.Tech / MCA,Data & AI,Chennai,1,5,5,0,3,3,4.66,0.74,10.0,44,Office,19,4.0,No,3.0,2.0,5.0,2.0
+N20397,22,Male,Single,BCA / B.Sc,Application Development,Hyderabad,1,1,0,1,0,3,5.87,1.22,7.3,47,Hybrid,4,99.0,No,4.0,1.0,3.0,5.0
+N20398,25,Male,Single,M.Tech / MCA,Consulting & Business Analysis,Delhi NCR,2,2,2,0,1,5,8.58,0.88,11.7,46,Hybrid,23,3.0,No,1.0,,4.0,5.0
+N20399,35,Male,Married,M.Tech / MCA,Infrastructure & Cloud,Bengaluru,4,10,4,3,3,4,22.58,0.91,10.9,49,Office,14,18.0,No,4.0,4.0,2.0,3.0
+N20400,35,Male,Married,BCA / B.Sc,Infrastructure & Cloud,Hyderabad,4,12,12,0,2,3,15.07,0.59,9.8,47,Remote,0,46.0,No,4.0,2.0,3.0,3.0
