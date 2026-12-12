@@ -21,8 +21,10 @@ from sklearn.pipeline import Pipeline
 from sklearn.preprocessing import FunctionTransformer, OneHotEncoder, StandardScaler
 
 # ---------------------------------------------------------------- settings
-TRAIN_FILE = "synthetic_attrition_indian_it.csv"   # labelled history (from Notebook 1)
-DEMO_FILE = "current_employees.csv"                 # current workforce to score (no labels)
+from pathlib import Path
+HERE = Path(__file__).parent
+TRAIN_FILE = HERE / "synthetic_attrition_indian_it.csv"
+DEMO_FILE = HERE / "current_employees.csv"
 TARGET, ID_COL = "Attrition", "EmployeeID"
 PROTECTED = ["Gender"]                              # never a model input
 SEED = 42
